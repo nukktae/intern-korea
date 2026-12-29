@@ -1,8 +1,28 @@
 {
-  "fetched_at": "2026-12-28T16:37:19+00:00",
+  "fetched_at": "2026-12-29T01:04:35+00:00",
   "filter": "Seoul · 체험형 인턴 · OPEN",
-  "count": 248,
+  "count": 250,
   "postings": [
+    {
+      "id": "374118",
+      "title": "[ANUA] 글로벌 SCM&물류 운영 인턴 (발주·수출)",
+      "organization": "주식회사 더파운더즈",
+      "organization_type": "스타트업",
+      "detail_url": "https://linkareer.com/activity/374118",
+      "apply_url": "https://thefounders.careers/job_posting/9qie4oVz?utm_source=linkareer",
+      "apply_type": "접수페이지",
+      "homepage_url": "https://thefounders.careers/",
+      "recruit_type": "ASAP",
+      "recruit_close_at": "2027-03-29T14:59:59+00:00",
+      "salary_info": "2,500,000원 ~ 2,500,000원/월",
+      "address": "서울 강남구 테헤란로 534",
+      "description_image_urls": "",
+      "description_image_local": "",
+      "logo_url": "https://media-cdn.linkareer.com/activity_manager/logos/1025074",
+      "description_text": "",
+      "view_count": 0,
+      "discovered_at": "2026-12-29T01:04:15+00:00"
+    },
     {
       "id": "374069",
       "title": "[동대문구시설관리공단] 인턴, 기간제근로자 공개채용 공고",
@@ -42,6 +62,26 @@
       "description_text": "",
       "view_count": 0,
       "discovered_at": "2026-12-28T16:36:58+00:00"
+    },
+    {
+      "id": "373967",
+      "title": "[ADO House] AI 엔지니어링 인턴 (AI 에이전트 시스템 및 지속적 학습)",
+      "organization": "에이디오하우스",
+      "organization_type": "외국계기업",
+      "detail_url": "https://linkareer.com/activity/373967",
+      "apply_url": "noah@adohouse.kr",
+      "apply_type": "이메일",
+      "homepage_url": "",
+      "recruit_type": "NORMAL",
+      "recruit_close_at": "2027-01-15T14:59:59+00:00",
+      "salary_info": "25,000원 ~ 25,000원/시간",
+      "address": "서울 강남구 도산대로 145",
+      "description_image_urls": "",
+      "description_image_local": "",
+      "logo_url": "https://media-cdn.linkareer.com/activity_manager/logos/1024722",
+      "description_text": "",
+      "view_count": 0,
+      "discovered_at": "2026-12-29T01:04:15+00:00"
     },
     {
       "id": "373956",
